@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>What Can JavaScript Do?</h2>
+
+<p id='ali'>JavaScript can change HTML attribute values.</p>
+
+
+<p>In this case JavaScript changes the value of the src (source) attribute of an image.</p>
+<button type="button" onclick="document.getElementById('ali').innerHTML = 'Merhaba betikçiler'">yazıyı değiş</button>
+<button onclick="document.getElementById('myImage').src='pic_bulbon.gif'">Turn on the light</button>
+
+<img id="myImage" src="pic_bulboff.gif" style="width:100px">
+
+<button onclick="document.getElementById('myImage').src='pic_bulboff.gif'">Turn off the light</button>
+
+</body>
+</html>
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+car=['ali','veli','x','y']
+
+for (let i=0;i<car.length;i++){ console.log(car[i]); alert(i)}
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+a=prompt("m ? y ?")
+
+if (a=="Muhammed"){
+ for (let i=0;i<a.length;i++){
+ alert(a[i]);
+ }
+}else if (a==="yusuf") {
+str=''
+for(let i=0;i<a.length;i++){
+str+=a[i]
+alert(str);
+}
+}else {
+alert("yanlış isim seçtin");
+}
